@@ -1,0 +1,27 @@
+/* src/Navbar.css */
+.navbar {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+  font-size: 1.5em;
+}
+
+.nav-link {
+  font-size: 1.1em;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ddd !important;
+}
+
+.btn-outline-light {
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+.btn-outline-light:hover {
+  background-color: #dc3545;
+  color: white;
+}
